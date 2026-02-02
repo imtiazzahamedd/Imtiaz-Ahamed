@@ -46,6 +46,20 @@
         font-size: 2rem;
         margin-bottom: 2rem;
     }
+        .name {
+            font-size: 4rem;
+            margin-top: 1rem;
+            /* display: block; */
+            line-height: 1.1;
+            font-family: "Protest Guerrilla";
+            letter-spacing: 0.5rem;
+        }
+    .about-content {
+        display: flex;
+        flex-direction: column;
+        gap: 3rem;
+        align-items: center;
+    }
 
     .hero-title {
         font-size: 2.5rem;
